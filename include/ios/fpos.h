@@ -7,7 +7,7 @@ namespace std {
 
 template<typename State>
 class fpos {
-    
+
 private:
     streamoff position;
     State conversion_state;
@@ -15,10 +15,10 @@ private:
 public:
     //constructors
     constexpr fpos() noexcept
-        : position(0), state{} {}
+        : position(0), conversion_state{} {}
 
     constexpr fpos(streamoff pos) noexcept
-        : position(pos), state{} {}
+        : position(pos), conversion_state{} {}
 
     //position
     constexpr operator streamoff() const noexcept {

@@ -1,0 +1,9 @@
+/*
+ * 27th november 2026
+ * include/bits/cstddef.h
+ * realization of standard cstddef
+ */
+
+#pragma once
+
+#include "include/bits/cstddef.h"

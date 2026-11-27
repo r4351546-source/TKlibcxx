@@ -10,7 +10,7 @@ struct char_traits;
 
 template<>
 struct char_traits<char> {
-    
+
     using off_type = streamoff;
     using state_type = mbstate_t;
     using pos_type = fpos<state_type>;
@@ -130,7 +130,8 @@ struct char_traits<char> {
 
     static int_type not_eof(int_type ch);
     
-        };
+        
+};
 };
 
 

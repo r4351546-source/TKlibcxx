@@ -1,13 +1,12 @@
-cmake_minimum_required(3.20)
+cmake_minimum_required(VERSION 3.20)
 
-add_library(tkstdc++ INTERFACE)
+project(TKlibcxx LANGUAGES CXX)
 
-set(CMAKE_CXX_STANDARD 20)
-set(CMAKE_CXX_STANDARD_REQUIRED ON)
-set(CMAKE_CXX_EXTENSIONS OFF)
-
+add_library(tkstdc++ PUBLIC)
 
 target_include_directories(tkstdc++ PUBLIC
     ${CMAKE_CURRENT_SOURCE_DIR}/include
     ${CMAKE_CURRENT_SOURCE_DIR}
 )
+
+target_compile_features(tkstdc++ PUBLIC cxx_std_20)
