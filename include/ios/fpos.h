@@ -7,9 +7,10 @@ namespace std {
 
 template<typename State>
 class fpos {
+    
 private:
     streamoff position;
-    State state;
+    State conversion_state;
 
 public:
     //constructors
