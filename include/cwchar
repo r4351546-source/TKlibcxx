@@ -1,0 +1,10 @@
+#pragma once
+
+namespace std {
+
+struct mbstate_t {
+    unsigned int state;
+};
+
+}
+
