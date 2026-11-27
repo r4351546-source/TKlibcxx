@@ -1,4 +1,7 @@
 #pragma once
+#include "include/cwchar"
+#include "include/ios/fpos.h"
+#include "include/compare/strong_ordering.h"
 
 namespace std {
 
@@ -7,6 +10,11 @@ struct char_traits;
 
 template<>
 struct char_traits<char> {
+    
+    using off_type = streamoff;
+    using state_type = mbstate_t;
+    using pos_type = fpos<state_type>;
+    using comparison_category = strong_ordering;
     using char_type = char;
     using int_type = int;
 
@@ -18,9 +26,14 @@ struct char_traits<char> {
         return c1 == c2;
     }
 
-    static bool lt(const char_type& c1, const char_type& c2) {
-        return c1 < c2;
-    }
+    static constexpr bool lt(
+    const char_type& c1,
+    const char_type& c2
+    ) noexcept 
+    {
+    return static_cast<unsigned char>(c1) <
+           static_cast<unsigned char>(c2);
+    }   
 
     static char_type* copy(
     char_type* dest,
