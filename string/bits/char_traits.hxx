@@ -1,7 +1,7 @@
 #pragma once
 #include "include/cwchar"
 #include "include/ios/fpos.h"
-#include "include/compare/strong_ordering.h"
+#include "compare/strong_ordering.h"
 
 namespace std {
 
