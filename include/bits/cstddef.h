@@ -9,7 +9,7 @@
 
 namespace std {
 
-    using size_t = unsigned long;
+    using size_t = __SIZE_TYPE__;
     using ptrdiff_t = long;
     using nullptr_t = decltype(nullptr);
 
