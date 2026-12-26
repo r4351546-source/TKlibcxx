@@ -26,7 +26,7 @@ Developed as part of the **TK Initiative (Toolchain Kit Initiative)** — an ind
 
 ## License
 
-Licensed under **TKIPL v1.0**. See [LICENSE](LICENSE) for details.
+Licensed under **Apache-2.0**. See [LICENSE](LICENSE) for details.
 
 ## Author
 
